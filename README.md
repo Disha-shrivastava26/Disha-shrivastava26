@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./githubimg.png" width="40%"  height="40%"/>
+
 
 # Hi 👋, I'm Disha
 
@@ -22,7 +22,7 @@ I'm a **Dual Degree B.Tech + M.Tech IT student at DAVV, Indore**, interested in 
 
 I enjoy turning ideas into products — from creating clean interfaces with **React** to working with APIs, databases, and backend systems.
 
-Currently learning and improving my skills in **React, JavaScript, Java, Spring Boot, backend development, cloud, and DSA**.
+Currently learning and improving my skills in **HTML, CSS, React, JavaScript and DSA**.
 
 > **Build. Break. Debug. Learn. Repeat.**
 
@@ -52,7 +52,7 @@ Currently learning and improving my skills in **React, JavaScript, Java, Spring 
 
 ## 🛠️ Tech Stack
 
-<img src="https://skillicons.dev/icons?i=cpp,java,js,html,css,react,vite,tailwind,nodejs,express,mysql,sqlite,git,github,postman,vscode,aws&perline=9" />
+<img src="https://skillicons.dev/icons?i=cpp,java,js,html,css,react,vite,tailwind,nodejs,express,mysql,sqlite,git,github,vscode,aws&perline=9" />
 
 </div>
 
@@ -62,9 +62,6 @@ Currently learning and improving my skills in **React, JavaScript, Java, Spring 
 
 ## 📊 GitHub Stats
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Disha-shrivastava26&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Disha-shrivastava26&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br><br>
 
@@ -74,13 +71,7 @@ Currently learning and improving my skills in **React, JavaScript, Java, Spring 
 
 ---
 
-<div align="center">
 
-## 📈 Activity Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Disha-shrivastava26&theme=tokyo-night&hide_border=true" />
-
-</div>
 
 ---
 
