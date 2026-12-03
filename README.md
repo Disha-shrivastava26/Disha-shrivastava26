@@ -1,45 +1,91 @@
-## Hi there 👋
+<div align="center">
 
+<img src="YOUR_ASTRONAUT_IMAGE_URL" width="100%" />
 
+# Hi 👋, I'm Disha
 
-# 👋 Hi, I'm Disha Shrivastava
+### IT Engineering Student • Frontend & Full-Stack Developer
 
-🎓 I'm an IT engineering student at DAVV with a passion for technology, design, and innovation.  
-💡 I love solving problems through code and crafting meaningful user experiences through UI/UX design.  
-🚀 Currently focusing on improving my DSA skills, building side projects, and exploring opportunities in tech.
+**Building things, solving problems, and learning every day.**
 
----
-
-## 👩‍💻 What I Do
-
-- 🔧 Learning Data Structures and Algorithms   
-- 🎨 Designing intuitive interfaces and case studies with Figma and Framer  
-- 🧠 Exploring AI/ML fundamentals and practical applications  
-- 🌐 Web Development with HTML, CSS, JavaScript  
-  
+</div>
 
 ---
 
-## 🔧 Tools & Technologies
+<div align="center">
 
-- **Programming Languages:** C++, Python, Java, JavaScript (ES6+)
+## 👩🏻‍💻 About Me
 
-- **Frontend Development:** HTML5, CSS3, JavaScript (ES6+)
+</div>
 
-- **Tools & Platforms:** Git, GitHub, Figma, Framer, Canva
+I'm a **Dual Degree B.Tech + M.Tech IT student at DAVV, Indore**, interested in software engineering and building practical web applications.
 
-- **Core Concepts:** Data Structures & Algorithms, Object-Oriented Programming (OOP), DOM Manipulation, Asynchronous JavaScript, REST APIs
+I enjoy turning ideas into products — from creating clean interfaces with **React** to working with APIs, databases, and backend systems.
 
-- **Currently Learning:** DBMS, UI/UX Research, Responsive Web Design, Full-Stack Development
+Currently learning and improving my skills in **React, JavaScript, Java, Spring Boot, backend development, cloud, and DSA**.
+
+> **Build. Break. Debug. Learn. Repeat.**
 
 ---
 
-## 📫 Let's Connect
+<div align="center">
 
-- 💼 LinkedIn :www.linkedin.com/in/disha-shrivastava-21a697274
-- 🎨 Behance:https://www.behance.net/dishashrivas26
-- 📬 Email: shrivastavadisha2004@gmail.com
+## 🤝 Connect
+
+<a href="https://github.com/Disha-shrivastava26">
+<img src="https://skillicons.dev/icons?i=github" width="45"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://linkedin.com/in/YOUR_USERNAME">
+<img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
+</a>
+&nbsp;&nbsp;
+<a href="mailto:YOUR_EMAIL">
+<img src="https://skillicons.dev/icons?i=gmail" width="45"/>
+</a>
+
+</div>
+
 ---
 
-Thanks for visiting my GitHub profile! Feel free to check out my repositories and reach out if you'd like to collaborate.
+<div align="center">
 
+## 🛠️ Tech Stack
+
+<img src="https://skillicons.dev/icons?i=cpp,java,js,html,css,react,vite,tailwind,nodejs,express,mysql,sqlite,git,github,postman,vscode,aws&perline=9" />
+
+</div>
+
+---
+
+<div align="center">
+
+## 📊 GitHub Stats
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Disha-shrivastava26&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Disha-shrivastava26&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com?user=Disha-shrivastava26&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+## 📈 Activity Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Disha-shrivastava26&theme=tokyo-night&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Keep building. Keep learning.
+
+</div>
