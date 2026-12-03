@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="YOUR_ASTRONAUT_IMAGE_URL" width="100%" />
+<img src="https://pin.it/7l2Vd7yyk" width="100%" />
 
 # Hi 👋, I'm Disha
 
