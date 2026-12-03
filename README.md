@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./githubimg.png" width="70%"  height="70%"/>
+<img src="./githubimg.png" width="40%"  height="40%"/>
 
 # Hi 👋, I'm Disha
 
