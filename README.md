@@ -18,7 +18,7 @@
 
 </div>
 
-I'm a **Dual Degree B.Tech + M.Tech IT student at DAVV, Indore**, interested in software engineering and building practical web applications.
+I'm a **Integrated B.Tech + M.Tech IT student at DAVV, Indore**, interested in software engineering and building practical web applications.
 
 I enjoy turning ideas into products — from creating clean interfaces with **React** to working with APIs, databases, and backend systems.
 
