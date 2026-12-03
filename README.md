@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://pin.it/7l2Vd7yyk" width="100%" />
+<img src="./githubimg.png" width="70%"  height="70%"/>
 
 # Hi 👋, I'm Disha
 
