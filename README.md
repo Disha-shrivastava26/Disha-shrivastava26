@@ -2,7 +2,7 @@
 
 
 
-# Hi 👋, I'm Disha
+# Hi 👋, I'm Disha Shrivastava
 
 ### IT Engineering Student • Frontend & Full-Stack Developer
 
