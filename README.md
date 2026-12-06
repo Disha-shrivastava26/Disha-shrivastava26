@@ -52,7 +52,7 @@ Currently learning and improving my skills in **HTML, CSS, React, JavaScript and
 
 ## 🛠️ Tech Stack
 
-<img src="https://skillicons.dev/icons?i=cpp,java,js,html,css,react,vite,tailwind,nodejs,express,mysql,sqlite,git,github,vscode,aws&perline=9" />
+<img src="https://skillicons.dev/icons?i=cpp,java,js,html,css,react,vite,tailwind,nodejs,express,mysql,sqlite,git,github,vscode,&perline=9" />
 
 </div>
 
